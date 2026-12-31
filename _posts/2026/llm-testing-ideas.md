@@ -36,3 +36,5 @@
 ### Security Boundaries 
 - Worst case scenario design and failover 
 - Safeguard 
+- Permissions Levels 
+- 
